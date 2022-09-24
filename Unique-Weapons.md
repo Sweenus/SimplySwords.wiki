@@ -2,9 +2,9 @@
 ![](https://cdn.modrinth.com/data/bK3Ubu9p/images/d9f344204e1decfad13b08a11101636ac55cb3a5.png)
 
 ## * [Soulstealer](https://github.com/Sweenus/SimplySwords/wiki/Soulstealer)
-## * Soulrender
+## * [Soulrender](https://github.com/Sweenus/SimplySwords/wiki/Soulrender)
 ## * Soulkeeper
-## * Emberblade
+## * [Emberblade](https://github.com/Sweenus/SimplySwords/wiki/Emberblade)
 ## * Hearthflame
 ## * Brimstone Claymore
 ## * Watcher Claymore
