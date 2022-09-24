@@ -23,3 +23,5 @@ If more than 5 blocks from a soulless target, blink to their location, returning
 * ("steal_invis_duration", 120f);
 * ("steal_blind_duration", 200f);
 * ("steal_radius", 30f);
+* ("soulstealer_damage_modifier", 0f);
+* ("soulstealer_attackspeed", -1.1f);
