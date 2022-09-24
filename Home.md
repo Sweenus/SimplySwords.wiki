@@ -2,7 +2,7 @@
 
 # Welcome to the Simply Swords wiki! (WiP)
 
-### Unique Weapons
+### [Unique Weapons](https://github.com/Sweenus/SimplySwords/wiki/Unique-Weapons)
 
 ### Weapon Types
 
