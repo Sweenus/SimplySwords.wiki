@@ -1,5 +1,5 @@
 ![](https://cdn.modrinth.com/data/bK3Ubu9p/images/4c6012de8437af9056e7b9921cb6452ce045de82.gif)
-# Mjolnir
+# Storm's Edge
 Unique 2H Twinblade - cannot be crafted
 
 ## Unique Effect: Storm
