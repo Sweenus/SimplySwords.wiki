@@ -44,6 +44,9 @@ Most Unique weapons can be repaired using Runic Tablets, however, there are a fe
 | ![Unique](https://imgur.com/lBsE9Qh.gif) | <ul><li>**Weapon Type:** _2H Claymore_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Waxweave_ <br>Attacking ignited enemies grants<br>you Strength and Haste.<br><br>When you would die, you are instead<br>imbued with regenerative wax,<br>healing you to full and granting<br>resistance for a short time.<br><br>This effect can only occur once<br>every Xs. Mainhand only.</li></ul> |
 ## Hiveheart
 ## Star's Edge
+|  |  |
+| ------------- | ------------- |
+| ![Unique](https://imgur.com/5qH1zPY.gif) | <ul><li>**Weapon Type:** _2H Twinblade_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Celestial Surge_ <br>During the day, your attacks inflict<br>Xs additional damage.<br>At night, your attacks gain lifesteal.</li><br><li>**Right Click:**<br>Evade backwards while gaining Speed.<br>Activate a second time to dash<br>forward, gaining resistance and<br>haste.</li></ul> |
 ## Wickpiercer
 |  |  |
 | ------------- | ------------- |
