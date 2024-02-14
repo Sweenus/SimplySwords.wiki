@@ -43,4 +43,6 @@ Most Unique weapons can be repaired using Runic Tablets, however, there are a fe
 ## Star's Edge
 ## Wickpiercer
 ## Tempest
-| ![Unique](https://imgur.com/N06JHx0.gif) | I am text to the right |
+|  |  |
+| ------------- | ------------- |
+| ![Unique](https://imgur.com/N06JHx0.gif) | <ul><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Speed:** _1.5_</li><li>**Attack Damage:** _6.0_</li><br><li>**Unique Effect:** _Vortex_ <br>Your attacks attach elemental<br>energy to the target, causing<br>damage over time and element<br>specific debuffs.<br><br>This effect stacks.</li><br><li>**Right Click:**<br>Return all nearby elements to<br>yourself, forming a vortex of<br>elemental energy around you,<br>damaging nearby enemies and<br>growing in size.</li></ul> |
