@@ -1,4 +1,4 @@
-![enter image description here](https://cdn.modrinth.com/data/bK3Ubu9p/images/0dd3d1284fa65eace85ee94c69306b6ce2d70437.png)
+![enter image description here](https://imgur.com/7FSLYtk.png)
 
 # Welcome to the Simply Swords wiki! (WiP)
 
