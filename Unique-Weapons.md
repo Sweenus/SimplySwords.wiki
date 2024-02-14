@@ -27,7 +27,7 @@ Most Unique weapons can be repaired using Runic Tablets, however, there are a fe
 ## Bramblethorn
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _1H Rapier_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _7.0_</li><li>**Attack Speed:** _2.2_</li><br><li>**Unique Effect:** _Plague_ <br>Chance on hit to release a blanket of toxic<br>spores, slowing and poisoning anything nearby.</li></ul> |
+| No Image | <ul><li>**Weapon Type:** _1H Rapier_</li><li>**Repair Ingredient:** _Wooden Planks_</li><li>**Attack Damage:** _7.0_</li><li>**Attack Speed:** _2.2_</li><br><li>**Unique Effect:** _Plague_ <br>Chance on hit to release a blanket of toxic<br>spores, slowing and poisoning anything nearby.</li></ul> |
 ## Watching Warglaive
 |  |  |
 | ------------- | ------------- |
