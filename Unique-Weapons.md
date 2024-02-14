@@ -17,7 +17,13 @@ Most Unique weapons can be repaired using Runic Tablets, however, there are a fe
 | ------------- | ------------- |
 | No Image | <ul><li>**Weapon Type:** _2H Claymore_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Brimstone_ <br>Chance on hit to spew forth explosive brimstone.</li></ul> |
 ## Storm's Edge
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _2H Twinblade_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Storm Jolt_ <br>Chance on hit to refresh ability cooldown.</li><br><li>**Right Click:**<br>Jolt forward like lightning, gaining<br>momentary invulnerability as well<br>as lingering speed and haste.</li></ul> |
 ## Stormbringer
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Shock Deflect_ <br>**Hold Right Click:**<br>Focus energy to a single point of your<br>blade, allowing you to momentarily block<br>incoming attacks.<br><br>When successfully timing this ability<br>with an enemy melee swing you will<br>perform a parry, dealing damage and<br>launching your opponent while also<br>reducing the ability cooldown.<br><br>Performing parries in succession will<br>increase the ability damage and cooldown.</li></ul> |
 ## Bramblethorn
 |  |  |
 | ------------- | ------------- |
