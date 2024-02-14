@@ -35,8 +35,17 @@ Most Unique weapons can be repaired using Runic Tablets, however, there are a fe
 ## Tainted Relic
 ## Righteous Relic
 ## Sunfire
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Righteous Standard_ <br>Chance on hit to regenerate health.</li><br><li>**Right Click:**<br>Summons a Righteous Battle Standard that<br>ignites, damages, and slows enemies whilst<br>periodically granting strength and health<br>to friendly players within its vicinity.</li></ul> |
 ## Harbinger
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Abyssal Standard_ <br>Chance on hit to inflict weakness.</li><br><li>**Right Click:**<br>Summons an Abyssal Battle Standard that<br>pulls, damages, and slows enemies whilst<br>periodically granting haste to friendly<br>players within its vicinity.</li></ul> |
 ## Whisperwind
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _2H Katana_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Fatal Flicker_ <br>Chance on hit to refresh ability cooldown.</li><br><li>**Right Click:**<br>Perform a swift forward dash, gaining<br>resistance and absorption, and inflicting<br>enemies in your path with Echo.<br>For every target hit by the dash, the<br>amount of Echo you inflict is increased.</li></ul> |
 ## Emberlash
 |  |  |
 | ------------- | ------------- |
