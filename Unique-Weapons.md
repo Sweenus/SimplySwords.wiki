@@ -30,10 +30,25 @@ Most Unique weapons can be repaired using Runic Tablets, however, there are a fe
 ## Soulstealer
 ## Mjolnir
 ## Lichblade
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _2H Claymore_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><li>Can be upgraded via crafting.</li><br><li>**Unique Effect:** _Soul Anguish_ <br>Tortured souls radiate from you,<br>damaging any nearby enemies.</li><br><li>**Hold Right Click:**<br>Command your souls to attack<br>a distant target, dealing rapid<br>damage. Chance to siphon health.<br><br>After the attack subsides, your souls<br>return to you and, when reaching you,<br>grant you absorption.</li></ul> |
 ## Shadowsting
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _1H Rapier_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Shadowmist_ <br>Chance on hit to deal magic damage that<br>scales with your targets armor value.</li><br><li>**Right Click:**<br>Create a blinding shadowy mist at your feet<br>and shadowstep forward a short distance.</li></ul> |
 ## Dormant Relic
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>Can be upgraded via crafting</li></ul> |
 ## Tainted Relic
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>Can be upgraded via crafting</li></ul> |
 ## Righteous Relic
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>Can be upgraded via crafting</li></ul> |
 ## Sunfire
 |  |  |
 | ------------- | ------------- |
