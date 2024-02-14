@@ -10,7 +10,5 @@
 
 ### [Friendly Fire](https://github.com/Sweenus/SimplySwords/wiki/Friendly-Fire)
 
-### Weapon Types
-
-### Loot rules
+### [Weapon Types](https://github.com/Sweenus/SimplySwords/wiki/Weapon-Types)
 
