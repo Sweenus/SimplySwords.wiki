@@ -43,6 +43,9 @@ Most Unique weapons can be repaired using Runic Tablets, however, there are a fe
 | ------------- | ------------- |
 | ![Unique](https://imgur.com/lBsE9Qh.gif) | <ul><li>**Weapon Type:** _2H Claymore_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Waxweave_ <br>Attacking ignited enemies grants<br>you Strength and Haste.<br><br>When you would die, you are instead<br>imbued with regenerative wax,<br>healing you to full and granting<br>resistance for a short time.<br><br>This effect can only occur once<br>every Xs. Mainhand only.</li></ul> |
 ## Hiveheart
+|  |  |
+| ------------- | ------------- |
+| ![Unique](https://imgur.com/P5HDw8v.gif) | <ul><li>**Weapon Type:** _2H Hammer_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Hivemind_ <br>Release an angry bee on hit<br>that stings your target before<br>disappearing.<br><br>This effect can only occur once<br>every Xs.</li><br><li>**Right Click:**<br>Your bees focus on producing<br>regenerative honey, healing you<br>over time but placing the<br>Hivemind ability on cooldown.</li></ul> |
 ## Star's Edge
 |  |  |
 | ------------- | ------------- |
