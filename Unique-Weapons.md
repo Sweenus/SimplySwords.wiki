@@ -61,3 +61,11 @@ Most Unique weapons can be repaired using Runic Tablets, however, there are a fe
 |  |  |
 | ------------- | ------------- |
 | ![Unique](https://imgur.com/N06JHx0.gif) | <ul><li>**Weapon Type:** _1H Chakram_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _6.0_</li><li>**Attack Speed:** _1.5_</li><br><li>**Unique Effect:** _Vortex_ <br>Your attacks attach elemental<br>energy to the target, causing<br>damage over time and element<br>specific debuffs.<br><br>This effect stacks.</li><br><li>**Right Click:**<br>Return all nearby elements to<br>yourself, forming a vortex of<br>elemental energy around you,<br>damaging nearby enemies and<br>growing in size.</li></ul> |
+## Ribboncleaver (Coming Soon)
+|  |  |
+| ------------- | ------------- |
+| ![Unique](https://imgur.com/KyQuO4w.gif) | <ul><li>**Weapon Type:** _2H Claymore_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Ribbonwrath_ <br>Wielding Ribboncleaver causes<br>you to move 5% slower, but take<br>15% less damage.</li><br><li>**Right Click:**<br>Dash forward, causing your<br>next attack to deal 200%<br>damage and heal you equal<br>to the damage dealt.</li></ul> |
+## Flamewind (Coming Soon)
+|  |  |
+| ------------- | ------------- |
+| ![Unique](https://imgur.com/ZbuQfrD.gif) | <ul><li>**Weapon Type:** _2H Glaive_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Emberstorm_ <br>Attacking targets afflicted<br>with flame seed reduces<br>Emberstorm's cooldown.</li><br><li>**Right Click:**<br>Plant a seed of flame within<br>the nearest enemy, dealing<br>damage over time.<br><br>Upon expiring, the seed<br>detonates, dealing area<br>damage and spreading<br>the effect to nearby enemies.</li></ul> |
