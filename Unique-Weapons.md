@@ -8,18 +8,38 @@ Unique weapons are powerful weapons that posess unique abilities and deal slight
 ### How do I repair Unique weapons?
 Most Unique weapons can be repaired using Runic Tablets, however, there are a few exceptions to this - take a look at the wiki entry for your Unique weapon to find its repair ingredient.
 
-## * Soulstealer
-## * Soulrender
-## * Soulkeeper
-## * Emberblade
-## * Hearthflame
-## * Brimstone Claymore
-## * Watcher Claymore
-## * Watching Warglaives
-## * Storm's Edge
-## * Stormbringer
-## * Sword on a Stick
-## * Bramblethorn
-## * Longsword of the plague
-## * Twisted Blade
-## * Mjolnir
+## The Watcher
+## Brimstone Claymore
+## Storm's Edge
+## Stormbringer
+## Bramblethorn
+## Watching Warglaive
+## Toxic Longsword
+## Emberblade
+## Frostfall
+## Soulpyre
+## Molten Edge
+## Livyatan
+## Icewhisper
+## Arcanethyst
+## Thunderbrand
+## Hearthflame
+## Twisted Blade
+## Soulrender
+## Soulkeeper
+## Soulstealer
+## Mjolnir
+## Lichblade
+## Shadowsting
+## Dormant Relic
+## Tainted Relic
+## Righteous Relic
+## Sunfire
+## Harbinger
+## Whisperwind
+## Emberlash
+## Waxweaver
+## Hiveheart
+## Star's Edge
+## Wickpiercer
+## Tempest
