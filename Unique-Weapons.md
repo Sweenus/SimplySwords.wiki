@@ -38,6 +38,9 @@ Most Unique weapons can be repaired using Runic Tablets, however, there are a fe
 ## Harbinger
 ## Whisperwind
 ## Emberlash
+|  |  |
+| ------------- | ------------- |
+| ![Unique](https://imgur.com/Uklj4sX.gif) | <ul><li>**Weapon Type:** _1H Dagger_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Smoulder_ <br>Your attacks inflict Smouldering.<br>Attacking enemies inflicted with<br>Smouldering causes you to deal an<br>additional X damage per stack.</li><br><li>**Right Click:**<br>Evade backwards while cauterising<br>your wounds, healing for X% of Max HP.</li></ul> |
 ## Waxweaver
 |  |  |
 | ------------- | ------------- |
