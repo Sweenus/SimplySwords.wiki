@@ -17,10 +17,25 @@ Most Unique weapons can be repaired using Runic Tablets, however, there are a fe
 ## Toxic Longsword
 ## Emberblade
 ## Frostfall
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _1H Hammer_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Frost Fury_ <br>Chance on hit to encase nearby enemies in<br>ice, causing them to take no damage.<br>After Xs the ice shatters causing X damage.</li><br><li>**Right Click:**<br>Encase yourself in ice for Xs, rendering you<br>immune and granting you regeneration.</li></ul> |
 ## Soulpyre
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _2H Axe_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Soul Tether_ <br>**Right Click:**<br>Instigate a tethering of souls, trading places<br>with and freezing your target while gaining<br>haste and resistances.<br>Upon reaching your destination, ignite nearby<br>enemies and pull them closer to you.<br><br>After Xs your soul tether is severed<br>causing you to trade places with your target<br>a second time.</li></ul> |
 ## Molten Edge
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _1H Axe_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Molten Roar_ <br>Chance on hit to ignite your enemy or yourself.<br>If low HP, gain regeneration instead.<br><br>Gain strength and speed relative to missing HP.</li><br><li>**Right Click:**<br>Release a powerful roar, knocking back and<br>igniting nearby enemies. Gain resistance and<br>onslaught with a duration relative to enemies hit.</li></ul> |
 ## Livyatan
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _1H Axe_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Frost Shatter_ <br>Chance on hit to encase nearby enemies in<br>ice, causing them to take no damage.<br><br>After Xs the ice shatters causing X damage.</li><br><li>**Hold Right Click:**<br>Preemptively shatter the ice encasing your<br>enemies, dealing more damage the earlier you shatter.</li></ul> |
 ## Icewhisper
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _2H Halberd_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Permafrost_ <br>While wielded, gain a frost aura that deals<br>damage and slows enemies within X blocks.</li><br><li>**Hold Right Click:**<br>Drain your hunger in order to summon a<br>blizzard at your location, slowing and dealing<br>increased damage to enemies within X blocks.</li></ul> |
 ## Arcanethyst
 |  |  |
 | ------------- | ------------- |
