@@ -22,7 +22,13 @@ Most Unique weapons can be repaired using Runic Tablets, however, there are a fe
 ## Livyatan
 ## Icewhisper
 ## Arcanethyst
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _2H Halberd_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Arcane Assault_ <br>Chance on hit to levitate your target.</li><br><li>**Hold Right Click:**<br>Channel your arcane energy to assault<br>nearby enemies, lifting them into the<br>air while dealing damage over time,<br>then slamming them into the ground.</li></ul> |
 ## Thunderbrand
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _2H Halberd_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Thunder Blitz_ <br>Chance on hit to refresh ability cooldown.</li><br><li>**Hold Right Click:**<br>Momentarily slow yourself and charge your<br>weapon, dealing area damage to nearby foes.<br>Once charged, dash forward, gaining haste<br>and dealing enormous damage to enemies in<br>your path.</li></ul> |
 ## Hearthflame
 |  |  |
 | ------------- | ------------- |
