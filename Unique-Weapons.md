@@ -9,13 +9,31 @@ Unique weapons are powerful weapons that posess unique abilities and deal slight
 Most Unique weapons can be repaired using Runic Tablets, however, there are a few exceptions to this - take a look at the wiki entry for your Unique weapon to find its repair ingredient.
 
 ## The Watcher
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _2H Claymore_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Omen_ <br>Chance on hit to rip the life from a<br>target below X% HP and grant some<br>of it as absorption to the wielder.</li><br><li>**Unique Effect:** _Watcher_ <br>Chance on hit to siphon the health<br>of nearby enemies, healing the wielder.</li></ul> |
 ## Brimstone Claymore
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _2H Claymore_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Brimstone_ <br>Chance on hit to spew forth explosive brimstone.</li></ul> |
 ## Storm's Edge
 ## Stormbringer
 ## Bramblethorn
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _1H Rapier_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Plague_ <br>Chance on hit to release a blanket of toxic<br>spores, slowing and poisoning anything nearby.</li></ul> |
 ## Watching Warglaive
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _1H Warglaive_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Omen_ <br>Chance on hit to rip the life from a<br>target below X% HP and grant some<br>of it as absorption to the wielder.</li><br><li>**Unique Effect:** _Watcher_ <br>Chance on hit to siphon the health<br>of nearby enemies, healing the wielder.</li></ul> |
 ## Toxic Longsword
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Plague_ <br>Chance on hit to convert positive effects<br>into their negative counterpart.</li></ul> |
 ## Emberblade
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Ember Ire_ <br>Chance on hit to cloak the wielder in<br>flames, damaging them while granting strength.</li><br><li>**Right Click:**<br>Consume the flames, losing strength and<br>summoning forth a fireball.</li></ul> |
 ## Frostfall
 |  |  |
 | ------------- | ------------- |
