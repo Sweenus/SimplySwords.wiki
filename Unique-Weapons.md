@@ -1,6 +1,6 @@
 ![](https://imgur.com/iduZbq5.png)
 ### What are Unique weapons?
-Unique weapons are powerful weapons that posess unique abilities and deal slightly more damage than their Netherite counterparts.
+Unique weapons are powerful weapons that possess unique abilities and deal slightly more damage than their Netherite counterparts.
 ### Where can I find Unique weapons?
 * Unique weapons can be found in any chest throughout your adventures, including chests from most modded structures. The chance to find a unique weapon is very low.
 * By default, Unique weapons can also be obtained by defeating the Wither & Ender Dragon at a 5% and 50% chance respectively.
