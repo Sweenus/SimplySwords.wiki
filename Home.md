@@ -4,6 +4,8 @@
 
 ### [Unique Weapons](https://github.com/Sweenus/SimplySwords/wiki/Unique-Weapons)
 
+### [Gem Sockets](https://github.com/Sweenus/SimplySwords/wiki/Gem-Socketing)
+
 ### Weapon Types
 
 ### Loot rules
