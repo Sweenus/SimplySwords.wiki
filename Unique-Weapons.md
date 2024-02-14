@@ -42,6 +42,9 @@ Most Unique weapons can be repaired using Runic Tablets, however, there are a fe
 ## Hiveheart
 ## Star's Edge
 ## Wickpiercer
+|  |  |
+| ------------- | ------------- |
+| ![Unique](https://imgur.com/GyguIfs.gif) | <ul><li>**Weapon Type:** _1H Spear_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Flicker Fury_ <br>When you would die, you are instead<br>imbued with regenerative wax,<br>healing you to full and granting<br>resistance for a short time.<br><br>This effect can only occur once<br>every Xs. Mainhand only.</li><br><li>**Right Click:**<br>Instill your mind with fury,<br>gaining a significant bonus<br>to attack speed and allowing<br>each strike of Wickpiercer<br>to hit twice for Xs.</li></ul> |
 ## Tempest
 |  |  |
 | ------------- | ------------- |
