@@ -6,6 +6,8 @@
 
 ### [Gem Sockets](https://github.com/Sweenus/SimplySwords/wiki/Gem-Socketing)
 
+### [Friendly Fire](https://github.com/Sweenus/SimplySwords/wiki/Friendly-Fire)
+
 ### Weapon Types
 
 ### Loot rules
