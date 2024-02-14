@@ -9,6 +9,11 @@ Once created, left click the item in your inventory to identify the runic power.
 
 <br>
 
+### How do I repair a Runic Weapon?
+Runic weapons can be repaired with Netherite Ingots.
+
+<br>
+
 ### How do I obtain a Runic Tablet?
 Runic Tablets have a low chance to be found in any chest, including chests found in modded structures.
 
