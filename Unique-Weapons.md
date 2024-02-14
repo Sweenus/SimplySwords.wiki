@@ -24,11 +24,29 @@ Most Unique weapons can be repaired using Runic Tablets, however, there are a fe
 ## Arcanethyst
 ## Thunderbrand
 ## Hearthflame
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _2H Hammer_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Volcanic Fury_ <br>Chance on hit to ignite your target<br>and send them flying.</li><br><li>**Hold Right Click:**<br>Channel your fury, exchanging health to<br>gain resistance, whilst causing tremors<br>that pull enemies towards you.<br><br>Stop channelling to unleash your fury,<br>launching, igniting, and dealing more<br>damage the longer the channel.</li></ul> |
 ## Twisted Blade
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _2H Claymore_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Ferocity_ <br>Chance on hit to increase your attack<br>speed, stacking up to 15 times.</li><br><li>**Right Click:**<br>Consume all stacks, gaining strength,<br>for a duration equal to the amount of<br>stacks consumed.</li></ul> |
 ## Soulrender
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _2H Scythe_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Soul Rend_ <br>Chance on hit to inflict stacking weakening<br>effects.</li><br><li>**Right Click:**<br>Consume all stacks from surrounding foes,<br>damaging them and healing you relative to<br>the stacks consumed.</li><br><li>Can be used as a 1H weapon, but deals significantly less damage.</li></ul> |
 ## Soulkeeper
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _2H Hammer_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Soul Meld_ <br>Chance on hit to absorb nearby souls, toughening<br>and slowing the attack speed of the wielder.</li><br><li>**Right Click:**<br>Release the souls, transferring the attack<br>speed debuff to nearby foes and regenerating<br>the wielder.</li></ul> |
 ## Soulstealer
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _1H Dagger_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Soul Steal_ <br>Chance on hit to absorb your opponents soul,<br>hastening you while slowing and marking your<br>target for death.</li><br><li>**Right Click:**<br>If within 5 blocks of a soulless target,<br>return their soul, leap forward, and gain<br>invisibility.<br><br>If more than 5 blocks from a soulless target,<br>blink to their location, returning their soul<br>with force, blinding and damaging them.</li></ul> |
 ## Mjolnir
+|  |  |
+| ------------- | ------------- |
+| No Image | <ul><li>**Weapon Type:** _1H Chakram_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _N/A_</li><li>**Attack Speed:** _N/A_</li><br><li>**Unique Effect:** _Storm_ <br>When raining/wet: Chance on hit to bring<br>lightning down from the sky upon your foes.</li><br><li>**Hold Right Click:**<br>While channelled, gain resistance and create<br>a localised storm that rains lightning down<br>on nearby enemies.</li></ul> |
 ## Lichblade
 |  |  |
 | ------------- | ------------- |
