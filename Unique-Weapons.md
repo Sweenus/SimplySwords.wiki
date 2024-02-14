@@ -43,5 +43,4 @@ Most Unique weapons can be repaired using Runic Tablets, however, there are a fe
 ## Star's Edge
 ## Wickpiercer
 ## Tempest
-<img style="float: right;" src="[whatever.jpg](https://imgur.com/N06JHx0).gif">
-text aligned here
+| ![Unique](https://imgur.com/N06JHx0.gif) | I am text to the right |
