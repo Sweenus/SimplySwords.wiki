@@ -2,6 +2,8 @@
 
 # Welcome to the Simply Swords wiki! (WiP)
 
+### [Runic Weapons](https://github.com/Sweenus/SimplySwords/wiki/Runic-Weapons)
+
 ### [Unique Weapons](https://github.com/Sweenus/SimplySwords/wiki/Unique-Weapons)
 
 ### [Gem Sockets](https://github.com/Sweenus/SimplySwords/wiki/Gem-Socketing)
