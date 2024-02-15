@@ -27,12 +27,12 @@ Most Unique weapons can be repaired using Runic Tablets, however, there are a fe
 ## Bramblethorn
 |  |  |
 | ------------- | ------------- |
-| ![](https://imgur.com/d1MU5Oa.jpg) | <ul><li>**Weapon Type:** _1H Rapier_</li><li>**Repair Ingredient:** _Wooden Planks_</li><li>**Attack Damage:** _7.0_</li><li>**Attack Speed:** _2.2_</li><br><li>**Unique Effect:** _Plague_ <br>Chance on hit to release a blanket of toxic<br>spores, slowing and poisoning anything nearby.</li></ul> |
+| ![](https://imgur.com/d1MU5Oa.jpg) | <ul><li>**Weapon Type:** _1H Rapier_</li><li>**Repair Ingredient:** _Wooden Planks_</li><li>**Attack Damage:** _7.0_</li><li>**Attack Speed:** _2.2_</li><br><li>**Unique Effect:** _Bramblethorn_ <br>Chance on hit to release a blanket of toxic<br>spores, slowing and poisoning anything nearby.</li></ul> |
 ## Watching Warglaive
 |  |  |
 | ------------- | ------------- |
 | ![](https://imgur.com/IbRR0yQ.gif) | <ul><li>**Weapon Type:** _1H Warglaive_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _1.8_</li><br><li>**Unique Effect:** _Omen_ <br>Chance on hit to rip the life from a<br>target below X% HP and grant some<br>of it as absorption to the wielder.</li><br><li>**Unique Effect:** _Watcher_ <br>Chance on hit to siphon the health<br>of nearby enemies, healing the wielder.</li></ul> |
-## Toxic Longsword
+## Longsword of the plague
 |  |  |
 | ------------- | ------------- |
 | ![](https://imgur.com/zcTJS56.gif) | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _1.6_</li><br><li>**Unique Effect:** _Plague_ <br>Chance on hit to convert positive effects<br>into their negative counterpart.</li></ul> |
