@@ -39,79 +39,79 @@ Most Unique weapons can be repaired using Runic Tablets, however, there are a fe
 ## Emberblade
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _1.6_</li><br><li>**Unique Effect:** _Ember Ire_ <br>Chance on hit to cloak the wielder in<br>flames, damaging them while granting strength.</li><br><li>**Right Click:**<br>Consume the flames, losing strength and<br>summoning forth a fireball.</li></ul> |
+| ![](https://imgur.com/fBh9mHG.gif) | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _1.6_</li><br><li>**Unique Effect:** _Ember Ire_ <br>Chance on hit to cloak the wielder in<br>flames, damaging them while granting strength.</li><br><li>**Right Click:**<br>Consume the flames, losing strength and<br>summoning forth a fireball.</li></ul> |
 ## Frostfall
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _1H Hammer_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _11_</li><li>**Attack Speed:** _1.5_</li><br><li>**Unique Effect:** _Frost Fury_ <br>Chance on hit to encase nearby enemies in<br>ice, causing them to take no damage.<br>After Xs the ice shatters causing X damage.</li><br><li>**Right Click:**<br>Encase yourself in ice for Xs, rendering you<br>immune and granting you regeneration.</li></ul> |
+| ![](https://imgur.com/MgrayOa.jpg) | <ul><li>**Weapon Type:** _1H Hammer_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _11_</li><li>**Attack Speed:** _1.5_</li><br><li>**Unique Effect:** _Frost Fury_ <br>Chance on hit to encase nearby enemies in<br>ice, causing them to take no damage.<br>After Xs the ice shatters causing X damage.</li><br><li>**Right Click:**<br>Encase yourself in ice for Xs, rendering you<br>immune and granting you regeneration.</li></ul> |
 ## Soulpyre
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _2H Axe_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _13_</li><li>**Attack Speed:** _1.0_</li><br><li>**Unique Effect:** _Soul Tether_ <br>**Right Click:**<br>Instigate a tethering of souls, trading places<br>with and freezing your target while gaining<br>haste and resistances.<br>Upon reaching your destination, ignite nearby<br>enemies and pull them closer to you.<br><br>After Xs your soul tether is severed<br>causing you to trade places with your target<br>a second time.</li></ul> |
+| ![](https://imgur.com/DNFhIri.gif) | <ul><li>**Weapon Type:** _2H Axe_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _13_</li><li>**Attack Speed:** _1.0_</li><br><li>**Unique Effect:** _Soul Tether_ <br>**Right Click:**<br>Instigate a tethering of souls, trading places<br>with and freezing your target while gaining<br>haste and resistances.<br>Upon reaching your destination, ignite nearby<br>enemies and pull them closer to you.<br><br>After Xs your soul tether is severed<br>causing you to trade places with your target<br>a second time.</li></ul> |
 ## Molten Edge
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _1H Axe_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _10_</li><li>**Attack Speed:** _1.9_</li><br><li>**Unique Effect:** _Molten Roar_ <br>Chance on hit to ignite your enemy or yourself.<br>If low HP, gain regeneration instead.<br><br>Gain strength and speed relative to missing HP.</li><br><li>**Right Click:**<br>Release a powerful roar, knocking back and<br>igniting nearby enemies. Gain resistance and<br>onslaught with a duration relative to enemies hit.</li></ul> |
+| ![](https://imgur.com/FZWn08N.gif) | <ul><li>**Weapon Type:** _1H Axe_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _10_</li><li>**Attack Speed:** _1.9_</li><br><li>**Unique Effect:** _Molten Roar_ <br>Chance on hit to ignite your enemy or yourself.<br>If low HP, gain regeneration instead.<br><br>Gain strength and speed relative to missing HP.</li><br><li>**Right Click:**<br>Release a powerful roar, knocking back and<br>igniting nearby enemies. Gain resistance and<br>onslaught with a duration relative to enemies hit.</li></ul> |
 ## Livyatan
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _1H Axe_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _10_</li><li>**Attack Speed:** _1.9_</li><br><li>**Unique Effect:** _Frost Shatter_ <br>Chance on hit to encase nearby enemies in<br>ice, causing them to take no damage.<br><br>After Xs the ice shatters causing X damage.</li><br><li>**Hold Right Click:**<br>Preemptively shatter the ice encasing your<br>enemies, dealing more damage the earlier you shatter.</li></ul> |
+| ![](https://imgur.com/23BcSu4.jpg) | <ul><li>**Weapon Type:** _1H Axe_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _10_</li><li>**Attack Speed:** _1.9_</li><br><li>**Unique Effect:** _Frost Shatter_ <br>Chance on hit to encase nearby enemies in<br>ice, causing them to take no damage.<br><br>After Xs the ice shatters causing X damage.</li><br><li>**Hold Right Click:**<br>Preemptively shatter the ice encasing your<br>enemies, dealing more damage the earlier you shatter.</li></ul> |
 ## Icewhisper
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _2H Halberd_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _13_</li><li>**Attack Speed:** _1.3_</li><br><li>**Unique Effect:** _Permafrost_ <br>While wielded, gain a frost aura that deals<br>damage and slows enemies within X blocks.</li><br><li>**Hold Right Click:**<br>Drain your hunger in order to summon a<br>blizzard at your location, slowing and dealing<br>increased damage to enemies within X blocks.</li></ul> |
+| ![](https://imgur.com/F14aofT.gif) | <ul><li>**Weapon Type:** _2H Halberd_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _13_</li><li>**Attack Speed:** _1.3_</li><br><li>**Unique Effect:** _Permafrost_ <br>While wielded, gain a frost aura that deals<br>damage and slows enemies within X blocks.</li><br><li>**Hold Right Click:**<br>Drain your hunger in order to summon a<br>blizzard at your location, slowing and dealing<br>increased damage to enemies within X blocks.</li></ul> |
 ## Arcanethyst
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _2H Halberd_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _13_</li><li>**Attack Speed:** _1.3_</li><br><li>**Unique Effect:** _Arcane Assault_ <br>Chance on hit to levitate your target.</li><br><li>**Hold Right Click:**<br>Channel your arcane energy to assault<br>nearby enemies, lifting them into the<br>air while dealing damage over time,<br>then slamming them into the ground.</li></ul> |
+| ![](https://imgur.com/SN9N08C.gif) | <ul><li>**Weapon Type:** _2H Halberd_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _13_</li><li>**Attack Speed:** _1.3_</li><br><li>**Unique Effect:** _Arcane Assault_ <br>Chance on hit to levitate your target.</li><br><li>**Hold Right Click:**<br>Channel your arcane energy to assault<br>nearby enemies, lifting them into the<br>air while dealing damage over time,<br>then slamming them into the ground.</li></ul> |
 ## Thunderbrand
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _2H Halberd_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _13_</li><li>**Attack Speed:** _1.3_</li><br><li>**Unique Effect:** _Thunder Blitz_ <br>Chance on hit to refresh ability cooldown.</li><br><li>**Hold Right Click:**<br>Momentarily slow yourself and charge your<br>weapon, dealing area damage to nearby foes.<br>Once charged, dash forward, gaining haste<br>and dealing enormous damage to enemies in<br>your path.</li></ul> |
+| ![](https://imgur.com/SKaPMwL.gif) | <ul><li>**Weapon Type:** _2H Halberd_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _13_</li><li>**Attack Speed:** _1.3_</li><br><li>**Unique Effect:** _Thunder Blitz_ <br>Chance on hit to refresh ability cooldown.</li><br><li>**Hold Right Click:**<br>Momentarily slow yourself and charge your<br>weapon, dealing area damage to nearby foes.<br>Once charged, dash forward, gaining haste<br>and dealing enormous damage to enemies in<br>your path.</li></ul> |
 ## Hearthflame
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _2H Hammer_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _14_</li><li>**Attack Speed:** _0.8_</li><br><li>**Unique Effect:** _Volcanic Fury_ <br>Chance on hit to ignite your target<br>and send them flying.</li><br><li>**Hold Right Click:**<br>Channel your fury, exchanging health to<br>gain resistance, whilst causing tremors<br>that pull enemies towards you.<br><br>Stop channelling to unleash your fury,<br>launching, igniting, and dealing more<br>damage the longer the channel.</li></ul> |
+| ![](https://imgur.com/8k7QV6u.jpg) | <ul><li>**Weapon Type:** _2H Hammer_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _14_</li><li>**Attack Speed:** _0.8_</li><br><li>**Unique Effect:** _Volcanic Fury_ <br>Chance on hit to ignite your target<br>and send them flying.</li><br><li>**Hold Right Click:**<br>Channel your fury, exchanging health to<br>gain resistance, whilst causing tremors<br>that pull enemies towards you.<br><br>Stop channelling to unleash your fury,<br>launching, igniting, and dealing more<br>damage the longer the channel.</li></ul> |
 ## Twisted Blade
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _2H Claymore_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _10_</li><li>**Attack Speed:** _1.4_</li><br><li>**Unique Effect:** _Ferocity_ <br>Chance on hit to increase your attack<br>speed, stacking up to 15 times.</li><br><li>**Right Click:**<br>Consume all stacks, gaining strength,<br>for a duration equal to the amount of<br>stacks consumed.</li></ul> |
+| ![](https://imgur.com/lHzPPjh.jpg) | <ul><li>**Weapon Type:** _2H Claymore_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _10_</li><li>**Attack Speed:** _1.4_</li><br><li>**Unique Effect:** _Ferocity_ <br>Chance on hit to increase your attack<br>speed, stacking up to 15 times.</li><br><li>**Right Click:**<br>Consume all stacks, gaining strength,<br>for a duration equal to the amount of<br>stacks consumed.</li></ul> |
 ## Soulrender
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _2H Scythe_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _10_</li><li>**Attack Speed:** _1.6_</li><br><li>**Unique Effect:** _Soul Rend_ <br>Chance on hit to inflict stacking weakening<br>effects.</li><br><li>**Right Click:**<br>Consume all stacks from surrounding foes,<br>damaging them and healing you relative to<br>the stacks consumed.</li><br><li>Can be used as a 1H weapon, but deals significantly less damage.</li></ul> |
+| ![](https://imgur.com/PAdGjSo.gif) | <ul><li>**Weapon Type:** _2H Scythe_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _10_</li><li>**Attack Speed:** _1.6_</li><br><li>**Unique Effect:** _Soul Rend_ <br>Chance on hit to inflict stacking weakening<br>effects.</li><br><li>**Right Click:**<br>Consume all stacks from surrounding foes,<br>damaging them and healing you relative to<br>the stacks consumed.</li><br><li>Can be used as a 1H weapon, but deals significantly less damage.</li></ul> |
 ## Soulkeeper
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _2H Hammer_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _14_</li><li>**Attack Speed:** _1.1_</li><br><li>**Unique Effect:** _Soul Meld_ <br>Chance on hit to absorb nearby souls, toughening<br>and slowing the attack speed of the wielder.</li><br><li>**Right Click:**<br>Release the souls, transferring the attack<br>speed debuff to nearby foes and regenerating<br>the wielder.</li></ul> |
+| ![](https://imgur.com/1sq5uop.gif) | <ul><li>**Weapon Type:** _2H Hammer_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _14_</li><li>**Attack Speed:** _1.1_</li><br><li>**Unique Effect:** _Soul Meld_ <br>Chance on hit to absorb nearby souls, toughening<br>and slowing the attack speed of the wielder.</li><br><li>**Right Click:**<br>Release the souls, transferring the attack<br>speed debuff to nearby foes and regenerating<br>the wielder.</li></ul> |
 ## Soulstealer
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _1H Dagger_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _6.0_</li><li>**Attack Speed:** _2.5_</li><br><li>**Unique Effect:** _Soul Steal_ <br>Chance on hit to absorb your opponents soul,<br>hastening you while slowing and marking your<br>target for death.</li><br><li>**Right Click:**<br>If within 5 blocks of a soulless target,<br>return their soul, leap forward, and gain<br>invisibility.<br><br>If more than 5 blocks from a soulless target,<br>blink to their location, returning their soul<br>with force, blinding and damaging them.</li></ul> |
+| ![](https://imgur.com/dF5mx8j.gif) | <ul><li>**Weapon Type:** _1H Dagger_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _6.0_</li><li>**Attack Speed:** _2.5_</li><br><li>**Unique Effect:** _Soul Steal_ <br>Chance on hit to absorb your opponents soul,<br>hastening you while slowing and marking your<br>target for death.</li><br><li>**Right Click:**<br>If within 5 blocks of a soulless target,<br>return their soul, leap forward, and gain<br>invisibility.<br><br>If more than 5 blocks from a soulless target,<br>blink to their location, returning their soul<br>with force, blinding and damaging them.</li></ul> |
 ## Mjolnir
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _1H Chakram_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _1.0_</li><br><li>**Unique Effect:** _Storm_ <br>When raining/wet: Chance on hit to bring<br>lightning down from the sky upon your foes.</li><br><li>**Hold Right Click:**<br>While channelled, gain resistance and create<br>a localised storm that rains lightning down<br>on nearby enemies.</li></ul> |
+| ![](https://imgur.com/BKNUxid.gif) | <ul><li>**Weapon Type:** _1H Chakram_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _1.0_</li><br><li>**Unique Effect:** _Storm_ <br>When raining/wet: Chance on hit to bring<br>lightning down from the sky upon your foes.</li><br><li>**Hold Right Click:**<br>While channelled, gain resistance and create<br>a localised storm that rains lightning down<br>on nearby enemies.</li></ul> |
 ## Lichblade
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _2H Claymore_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _13_</li><li>**Attack Speed:** _0.9_</li><li>Can be upgraded via crafting.</li><br><li>**Unique Effect:** _Soul Anguish_ <br>Tortured souls radiate from you,<br>damaging any nearby enemies.</li><br><li>**Hold Right Click:**<br>Command your souls to attack<br>a distant target, dealing rapid<br>damage. Chance to siphon health.<br><br>After the attack subsides, your souls<br>return to you and, when reaching you,<br>grant you absorption.</li></ul> |
+| ![](https://imgur.com/TjXCUHx.gif) | <ul><li>**Weapon Type:** _2H Claymore_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _13_</li><li>**Attack Speed:** _0.9_</li><li>Can be upgraded via crafting.</li><br><li>**Unique Effect:** _Soul Anguish_ <br>Tortured souls radiate from you,<br>damaging any nearby enemies.</li><br><li>**Hold Right Click:**<br>Command your souls to attack<br>a distant target, dealing rapid<br>damage. Chance to siphon health.<br><br>After the attack subsides, your souls<br>return to you and, when reaching you,<br>grant you absorption.</li></ul> |
 ## Shadowsting
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _1H Rapier_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _4.0_</li><li>**Attack Speed:** _2.3_</li><br><li>**Unique Effect:** _Shadowmist_ <br>Chance on hit to deal magic damage that<br>scales with your targets armor value.</li><br><li>**Right Click:**<br>Create a blinding shadowy mist at your feet<br>and shadowstep forward a short distance.</li></ul> |
+| ![](https://imgur.com/WRHiboP.gif) | <ul><li>**Weapon Type:** _1H Rapier_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _4.0_</li><li>**Attack Speed:** _2.3_</li><br><li>**Unique Effect:** _Shadowmist_ <br>Chance on hit to deal magic damage that<br>scales with your targets armor value.</li><br><li>**Right Click:**<br>Create a blinding shadowy mist at your feet<br>and shadowstep forward a short distance.</li></ul> |
 ## Dormant Relic
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _1.6_</li><br><li>Can be upgraded via crafting</li></ul> |
+| ![](https://imgur.com/WAz0qMq.jpg) | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _1.6_</li><br><li>Can be upgraded via crafting</li></ul> |
 ## Tainted Relic
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _1.6_</li><br><li>Can be upgraded via crafting</li></ul> |
+| ![](https://imgur.com/7FURlYc.gif) | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _1.6_</li><br><li>Can be upgraded via crafting</li></ul> |
 ## Righteous Relic
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _1.6_</li><br><li>Can be upgraded via crafting</li></ul> |
+| ![](https://imgur.com/5fs34JP.jpg) | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _1.6_</li><br><li>Can be upgraded via crafting</li></ul> |
 ## Sunfire
 |  |  |
 | ------------- | ------------- |
@@ -123,7 +123,7 @@ Most Unique weapons can be repaired using Runic Tablets, however, there are a fe
 ## Whisperwind
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _2H Katana_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _2.0_</li><br><li>**Unique Effect:** _Fatal Flicker_ <br>Chance on hit to refresh ability cooldown.</li><br><li>**Right Click:**<br>Perform a swift forward dash, gaining<br>resistance and absorption, and inflicting<br>enemies in your path with Echo.<br>For every target hit by the dash, the<br>amount of Echo you inflict is increased.</li></ul> |
+| ![](https://imgur.com/WKX2hOl.gif) | <ul><li>**Weapon Type:** _2H Katana_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _2.0_</li><br><li>**Unique Effect:** _Fatal Flicker_ <br>Chance on hit to refresh ability cooldown.</li><br><li>**Right Click:**<br>Perform a swift forward dash, gaining<br>resistance and absorption, and inflicting<br>enemies in your path with Echo.<br>For every target hit by the dash, the<br>amount of Echo you inflict is increased.</li></ul> |
 ## Emberlash
 |  |  |
 | ------------- | ------------- |
