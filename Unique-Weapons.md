@@ -11,31 +11,31 @@ Most Unique weapons can be repaired using Runic Tablets, however, there are a fe
 ## The Watcher
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _2H Claymore_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _12_</li><li>**Attack Speed:** _1.2_</li><br><li>**Unique Effect:** _Omen_ <br>Chance on hit to rip the life from a<br>target below X% HP and grant some<br>of it as absorption to the wielder.</li><br><li>**Unique Effect:** _Watcher_ <br>Chance on hit to siphon the health<br>of nearby enemies, healing the wielder.</li></ul> |
+| ![](https://imgur.com/DWz1S0N.gif) | <ul><li>**Weapon Type:** _2H Claymore_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _12_</li><li>**Attack Speed:** _1.2_</li><br><li>**Unique Effect:** _Omen_ <br>Chance on hit to rip the life from a<br>target below X% HP and grant some<br>of it as absorption to the wielder.</li><br><li>**Unique Effect:** _Watcher_ <br>Chance on hit to siphon the health<br>of nearby enemies, healing the wielder.</li></ul> |
 ## Brimstone Claymore
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _2H Claymore_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _12_</li><li>**Attack Speed:** _1.2_</li><br><li>**Unique Effect:** _Brimstone_ <br>Chance on hit to spew forth explosive brimstone.</li></ul> |
+| ![](https://imgur.com/A2ynyCy.gif) | <ul><li>**Weapon Type:** _2H Claymore_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _12_</li><li>**Attack Speed:** _1.2_</li><br><li>**Unique Effect:** _Brimstone_ <br>Chance on hit to spew forth explosive brimstone.</li></ul> |
 ## Storm's Edge
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _2H Twinblade_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _2.0_</li><br><li>**Unique Effect:** _Storm Jolt_ <br>Chance on hit to refresh ability cooldown.</li><br><li>**Right Click:**<br>Jolt forward like lightning, gaining<br>momentary invulnerability as well<br>as lingering speed and haste.</li></ul> |
+| ![](https://imgur.com/ISbq2Eu.gif) | <ul><li>**Weapon Type:** _2H Twinblade_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _2.0_</li><br><li>**Unique Effect:** _Storm Jolt_ <br>Chance on hit to refresh ability cooldown.</li><br><li>**Right Click:**<br>Jolt forward like lightning, gaining<br>momentary invulnerability as well<br>as lingering speed and haste.</li></ul> |
 ## Stormbringer
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _1.6_</li><br><li>**Unique Effect:** _Shock Deflect_ <br>**Hold Right Click:**<br>Focus energy to a single point of your<br>blade, allowing you to momentarily block<br>incoming attacks.<br><br>When successfully timing this ability<br>with an enemy melee swing you will<br>perform a parry, dealing damage and<br>launching your opponent while also<br>reducing the ability cooldown.<br><br>Performing parries in succession will<br>increase the ability damage and cooldown.</li></ul> |
+| ![](https://imgur.com/tUOnhA6.gif) | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _1.6_</li><br><li>**Unique Effect:** _Shock Deflect_ <br>**Hold Right Click:**<br>Focus energy to a single point of your<br>blade, allowing you to momentarily block<br>incoming attacks.<br><br>When successfully timing this ability<br>with an enemy melee swing you will<br>perform a parry, dealing damage and<br>launching your opponent while also<br>reducing the ability cooldown.<br><br>Performing parries in succession will<br>increase the ability damage and cooldown.</li></ul> |
 ## Bramblethorn
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _1H Rapier_</li><li>**Repair Ingredient:** _Wooden Planks_</li><li>**Attack Damage:** _7.0_</li><li>**Attack Speed:** _2.2_</li><br><li>**Unique Effect:** _Plague_ <br>Chance on hit to release a blanket of toxic<br>spores, slowing and poisoning anything nearby.</li></ul> |
+| ![](https://imgur.com/d1MU5Oa.jpg) | <ul><li>**Weapon Type:** _1H Rapier_</li><li>**Repair Ingredient:** _Wooden Planks_</li><li>**Attack Damage:** _7.0_</li><li>**Attack Speed:** _2.2_</li><br><li>**Unique Effect:** _Plague_ <br>Chance on hit to release a blanket of toxic<br>spores, slowing and poisoning anything nearby.</li></ul> |
 ## Watching Warglaive
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _1H Warglaive_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _1.8_</li><br><li>**Unique Effect:** _Omen_ <br>Chance on hit to rip the life from a<br>target below X% HP and grant some<br>of it as absorption to the wielder.</li><br><li>**Unique Effect:** _Watcher_ <br>Chance on hit to siphon the health<br>of nearby enemies, healing the wielder.</li></ul> |
+| ![](https://imgur.com/IbRR0yQ.gif) | <ul><li>**Weapon Type:** _1H Warglaive_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _1.8_</li><br><li>**Unique Effect:** _Omen_ <br>Chance on hit to rip the life from a<br>target below X% HP and grant some<br>of it as absorption to the wielder.</li><br><li>**Unique Effect:** _Watcher_ <br>Chance on hit to siphon the health<br>of nearby enemies, healing the wielder.</li></ul> |
 ## Toxic Longsword
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _1.6_</li><br><li>**Unique Effect:** _Plague_ <br>Chance on hit to convert positive effects<br>into their negative counterpart.</li></ul> |
+| ![](https://imgur.com/zcTJS56.gif) | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _1.6_</li><br><li>**Unique Effect:** _Plague_ <br>Chance on hit to convert positive effects<br>into their negative counterpart.</li></ul> |
 ## Emberblade
 |  |  |
 | ------------- | ------------- |
@@ -115,11 +115,11 @@ Most Unique weapons can be repaired using Runic Tablets, however, there are a fe
 ## Sunfire
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _1.6_</li><br><li>**Unique Effect:** _Righteous Standard_ <br>Chance on hit to regenerate health.</li><br><li>**Right Click:**<br>Summons a Righteous Battle Standard that<br>ignites, damages, and slows enemies whilst<br>periodically granting strength and health<br>to friendly players within its vicinity.</li></ul> |
+| ![](https://imgur.com/wNbNhBO.gif) | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _1.6_</li><br><li>**Unique Effect:** _Righteous Standard_ <br>Chance on hit to regenerate health.</li><br><li>**Right Click:**<br>Summons a Righteous Battle Standard that<br>ignites, damages, and slows enemies whilst<br>periodically granting strength and health<br>to friendly players within its vicinity.</li></ul> |
 ## Harbinger
 |  |  |
 | ------------- | ------------- |
-| No Image | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _1.6_</li><br><li>**Unique Effect:** _Abyssal Standard_ <br>Chance on hit to inflict weakness.</li><br><li>**Right Click:**<br>Summons an Abyssal Battle Standard that<br>pulls, damages, and slows enemies whilst<br>periodically granting haste to friendly<br>players within its vicinity.</li></ul> |
+| ![](https://imgur.com/onfOHYn.gif) | <ul><li>**Weapon Type:** _1H Longsword_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _1.6_</li><br><li>**Unique Effect:** _Abyssal Standard_ <br>Chance on hit to inflict weakness.</li><br><li>**Right Click:**<br>Summons an Abyssal Battle Standard that<br>pulls, damages, and slows enemies whilst<br>periodically granting haste to friendly<br>players within its vicinity.</li></ul> |
 ## Whisperwind
 |  |  |
 | ------------- | ------------- |
