@@ -148,11 +148,19 @@ Most Unique weapons can be repaired using Runic Tablets, however, there are a fe
 |  |  |
 | ------------- | ------------- |
 | ![Unique](https://imgur.com/N06JHx0.gif) | <ul><li>**Weapon Type:** _1H Chakram_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _6.0_</li><li>**Attack Speed:** _1.5_</li><br><li>**Unique Effect:** _Vortex_ <br>Your attacks attach elemental<br>energy to the target, causing<br>damage over time and element<br>specific debuffs.<br><br>This effect stacks.</li><br><li>**Right Click:**<br>Return all nearby elements to<br>yourself, forming a vortex of<br>elemental energy around you,<br>damaging nearby enemies and<br>growing in size.</li></ul> |
-## Ribboncleaver (Coming Soon)
+## Ribboncleaver
 |  |  |
 | ------------- | ------------- |
 | ![Unique](https://imgur.com/h9C27Xh.gif) | <ul><li>**Weapon Type:** _2H Claymore_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _13_</li><li>**Attack Speed:** _0.8_</li><br><li>**Unique Effect:** _Ribbonwrath_ <br>Wielding Ribboncleaver causes<br>you to move 5% slower, but take<br>15% less damage.</li><br><li>**Right Click:**<br>Dash forward, shrugging off<br>the next few incoming hits,<br>gaining knockback resistance,<br>and causing your next attack<br>to deal 200% damage to a<br>single target.</li></ul> |
-## Flamewind (Coming Soon)
+## Flamewind
 |  |  |
 | ------------- | ------------- |
 | ![Unique](https://imgur.com/O6kT7rC.gif) | <ul><li>**Weapon Type:** _2H Glaive_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _9.0_</li><li>**Attack Speed:** _1.4_</li><br><li>**Unique Effect:** _Emberstorm_ <br>When a flameseed detonates,<br>gain haste.</li><br><li>**Right Click:**<br>Plant a seed of flame within<br>the nearest enemy, dealing<br>damage over time.<br><br>Upon expiring, the seed<br>detonates, dealing area<br>damage and spreading<br>the effect to nearby enemies.<br>Spreads up to X times.</li></ul> |
+## Magiscythe
+|  |  |
+| ------------- | ------------- |
+| ![Unique](https://imgur.com/3uh4bvE.gif) | <ul><li>**Weapon Type:** _2H Scythe_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _10.0_</li><li>**Attack Speed:** _1.6_</li><br><li>**Unique Effect:** _Magistorm_ <br>Attacking enemies while<br>Magistorm is active grants a<br>chance to repair an equipped<br>item.</li><br><li>**Right Click:**<br>A localised magical storm<br>manifests above you, dealing<br>damage to nearby enemies.<br><br>Each time the storm strikes,<br>it has a chance to refresh its<br>duration and increases its<br>severity.</li></ul> |
+## Caelestis
+|  |  |
+| ------------- | ------------- |
+| ![Unique](https://imgur.com/IiXF3cU.gif) | <ul><li>**Weapon Type:** _2H Claymore_</li><li>**Repair Ingredient:** _Runic Tablet_</li><li>**Attack Damage:** _12.0_</li><li>**Attack Speed:** _1.1_</li><br><li>**Unique Effect:** _Astral Shift_ <br>While wielded, grants a chance<br>to completely avoid incoming<br>damage.</li><br><li>**Right Click:**<br>Briefly step into the astral plane,<br>becoming immune to damage for<br>Xs<br><br>Upon leaving the astral plane,<br>release a violent explosion,<br>dealing area damage relative<br>to the damage negated while<br>in the astral plane.</li></ul> |
